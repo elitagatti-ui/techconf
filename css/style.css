@@ -9,3 +9,6 @@ main {
 .custom-placeholder::placeholder{
     color: aliceblue;
 }
+.bg-hero{
+background: radial-gradient( rgb(31, 9, 105) , rgb(22, 20, 20))
+}
